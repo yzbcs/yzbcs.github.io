@@ -1,5 +1,6 @@
 ---
 permalink: /
+description: "Zongbo Yu (于宗伯), a master's student at Northeastern University. My research focuses on LLM Post-Training and LLM Agents."
 author_profile: true
 redirect_from:
   - /about/
