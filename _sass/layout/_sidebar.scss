@@ -208,12 +208,31 @@
   }
 }
 
+.author__affiliation,
 .author__bio {
   margin: 0;
+}
 
-  @include breakpoint($large) {
-    margin-top: 10px;
-    margin-bottom: 20px;
+.author__affiliation + .author__bio {
+  margin-top: 0.5em;
+}
+
+@include breakpoint($large) {
+  .sidebar {
+    .author__name {
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .author__content p,
+    .author__urls li {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .author__content .author__bio {
+      margin: 20px 0 15px;
+    }
   }
 }
 

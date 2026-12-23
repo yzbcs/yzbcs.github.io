@@ -1,59 +1,20 @@
 ---
 permalink: /
-title: "Home"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<!-- 主页内容：所有模块整合在一个页面，通过锚点跳转 -->
+<p id="about-me">Hi! I’m <strong>Zongbo Yu (于宗伯)</strong>, currently pursuing my master’s degree at the College of Computer Science and Engineering, Northeastern University (2026.09 – 2029.06). Prior to this, I received my bachelor’s degree in Computer Science and Technology from China University of Mining and Technology (Beijing) (2022.09 – 2026.06).</p>
 
-## About Me
+My research focuses on **LLM Post-Training** and **LLM Agents**. I am dedicated to exploring how data synthesis and learning from interaction experience can enhance the reasoning, generalization, and autonomous problem-solving capabilities of LLM agents.
 
-我是于宗伯，2026届本科生。
+<h2 id="news">🔥 News</h2>
 
-**研究兴趣**:
-- LLM
-- agent
+- *2026.12*: 🎉🎉 1 paper has been accepted by AAAI 2027 <strong class="news-oral">[Oral]</strong>:&nbsp; **CF-MoE**!
 
----
+<h2 id="education">📖 Education</h2>
 
-## News {: #news }
-
-| 日期 | 动态 |
-|------|------|
-| 2026-04 | 更新个人主页 |
-| （请补充） | |
-
----
-
-## Publications {: #publications }
-
-{% for pub in site.publications %}
-- {{ pub.title }} ({{ pub.date | date: "%Y" }})
-{% endfor %}
-
-*请编辑 `_publications/` 文件夹添加论文*
-
----
-
-## Education {: #education }
-
-| 时间 | 学校 | 专业 | 学位 |
-|------|------|------|------|
-| 2022 - 2026 | （请补充） | （请补充） | 本科 |
-
----
-
-## Internships {: #internships }
-
-| 时间 | 公司/机构 | 职位 |
-|------|-----------|------|
-| （请补充） | | |
-
----
-
-## Study {: #study }
-
-每日推送归档，请点击导航栏的 [Study](/study/) 查看。
+- *2026.09 - 2029.06 (now)*, Master of Natural Language Processing, College of Computer Science and Engineering, Northeastern University, Shenyang, China.
+- *2022.09 - 2026.06*, Bachelor of Engineering in Computer Science and Technology, School of Artificial Intelligence, China University of Mining and Technology (Beijing), Beijing, China.

@@ -1,20 +1,9 @@
-# 导航栏配置 - 单页面锚点跳转
-
 main:
   - title: "About Me"
     url: /#about-me
-
   - title: "News"
     url: /#news
-
-  - title: "Publications"
-    url: /#publications
-
   - title: "Education"
     url: /#education
-
-  - title: "Internships"
-    url: /#internships
-
   - title: "Study"
     url: /study/
