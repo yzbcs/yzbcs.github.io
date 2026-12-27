@@ -9,7 +9,7 @@ redirect_from:
 
 <p id="about-me">Hi! I’m <strong>Zongbo Yu (于宗伯)</strong>, currently pursuing my master’s degree at the College of Computer Science and Engineering, Northeastern University (2026.09 – 2029.06). Prior to this, I received my bachelor’s degree in Computer Science and Technology from China University of Mining and Technology (Beijing) (2022.09 – 2026.06).</p>
 
-My research focuses on **LLM Post-Training** and **LLM Agents**. I am dedicated to exploring how data synthesis and learning from interaction experience can enhance the reasoning, generalization, and autonomous problem-solving capabilities of LLM agents.
+My research focuses on **LLM Post-Training** and **LLM Agents**. I study how agents learn from synthetic data and from interacting with their environment. I’m especially interested in how agents apply what they learn to new tasks and environments.
 
 <h2 id="news">🔥 News</h2>
 
